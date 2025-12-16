@@ -47,6 +47,14 @@ export class PDFiumPage {
   }
 
   /**
+   * Get the rotation of the page in degrees
+   * Returns 0, 90, 180, or 270
+   */
+  getRotation(): number {
+    return this.module._FPDFPage_GetRotation(this.pageIdx);
+  }
+
+  /**
    * Extract text from the page
    */
   getText(): string {
@@ -66,7 +74,12 @@ export class PDFiumPage {
       const textPtr = this.module.wasmExports.malloc(bufferSize);
 
       try {
-        const length = this.module._FPDFText_GetText(textPage, 0, charCount, textPtr);
+        const length = this.module._FPDFText_GetText(
+          textPage,
+          0,
+          charCount,
+          textPtr
+        );
 
         if (length <= 0) {
           return "";
@@ -74,7 +87,11 @@ export class PDFiumPage {
 
         // Convert the UTF-16LE buffer to a JavaScript string
         // Subtract 1 from length to remove the null terminator
-        const buffer = new Uint8Array(this.module.HEAPU8.buffer, textPtr, (length - 1) * 2);
+        const buffer = new Uint8Array(
+          this.module.HEAPU8.buffer,
+          textPtr,
+          (length - 1) * 2
+        );
         const text = new TextDecoder("utf-16le").decode(buffer);
 
         return text;
@@ -90,7 +107,7 @@ export class PDFiumPage {
     options: PDFiumPageRenderParams = {
       scale: 1,
       render: "bitmap",
-    },
+    }
   ): Promise<PDFiumPageRender> {
     const { width: originalWidth, height: originalHeight } = this.getSize();
 
@@ -117,14 +134,20 @@ export class PDFiumPage {
     const ptr = this.module.wasmExports.malloc(buffSize);
     this.module.HEAPU8.fill(0, ptr, ptr + buffSize);
 
-    const bitmap = this.module._FPDFBitmap_CreateEx(width, height, FPDFBitmap.BGRA, ptr, width * BYTES_PER_PIXEL);
+    const bitmap = this.module._FPDFBitmap_CreateEx(
+      width,
+      height,
+      FPDFBitmap.BGRA,
+      ptr,
+      width * BYTES_PER_PIXEL
+    );
     this.module._FPDFBitmap_FillRect(
       bitmap,
       0, // left
       0, // top
       width, // width
       height, // height
-      0xffffffff, // color (white)
+      0xffffffff // color (white)
     );
 
     let flags = FPDFRenderFlag.REVERSE_BYTE_ORDER | FPDFRenderFlag.LCD_TEXT;
@@ -141,7 +164,7 @@ export class PDFiumPage {
       width, // size_x
       height, // size_y
       0, // rotate (0, normal)
-      flags, // flags
+      flags // flags
     );
     if (formIdx) {
       // Second draw pass – draw the interactive form widgets on top of previously draw call
@@ -156,7 +179,7 @@ export class PDFiumPage {
         width, // size_x
         height, // size_y
         0, // rotate (0, normal)
-        formFlags, // flags
+        formFlags // flags
       );
       this.module._FORM_OnBeforeClosePage(this.pageIdx, formIdx);
     }
@@ -188,7 +211,7 @@ export class PDFiumPage {
   async convertBitmapToImage(
     options: {
       render: PDFiumRenderFunction;
-    } & PDFiumRenderOptions,
+    } & PDFiumRenderOptions
   ): Promise<Uint8Array> {
     return await convertBitmapToImage(options);
   }

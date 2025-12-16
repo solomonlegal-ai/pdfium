@@ -9,6 +9,7 @@ export declare type PDFium = {
   _FPDF_GetPageHeight: (page: number) => number;
   _FPDFPage_CountObjects: (page: number) => number;
   _FPDFPage_GetObject: (page: number, i: number) => number;
+  _FPDFPage_GetRotation: (page: number) => number;
   _FPDFPageObj_GetType: (objectIdx: number) => number;
   _FPDFImageObj_GetBitmap: (objectIdx: number) => number;
   _FPDFImageObj_GetImageDataRaw: (objectIdx: number, buffer: number, lenght: number) => number;

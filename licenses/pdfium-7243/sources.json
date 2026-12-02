@@ -1,0 +1,117 @@
+{
+  "wrapperVersion": "2.1.10",
+  "wrapperLicenseSha256": "b60c044f81876f350bf5e309071bfc2057c444efd07d2b82790b786049d9d83f",
+  "engineRelease": "7243",
+  "wasmSha256": "71aec412a303a0405baee21c3d6d3f30ad2033dc02444130fe476be3976e2d09",
+  "buildSource": "https://github.com/paulocoutinhox/pdfium-lib/tree/7243",
+  "files": [
+    {
+      "component": "PDFium",
+      "file": "PDFium-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/chromium/pdfium/chromium/7243/LICENSE",
+      "sha256": "1fe9dea718fbd75cf149adaf4d8a22a4335604d964ddb76d1b45383dec8668c9"
+    },
+    {
+      "component": "Anti-Grain Geometry 2.3",
+      "file": "AGG-copying.txt",
+      "url": "https://raw.githubusercontent.com/chromium/pdfium/chromium/7243/third_party/agg23/copying",
+      "sha256": "0e16f9c2285583269242e94c6f502de0c9910dfcbbc7b386e236cdf29ecd4333"
+    },
+    {
+      "component": "Little CMS",
+      "file": "LCMS-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/chromium/pdfium/chromium/7243/third_party/lcms/LICENSE",
+      "sha256": "6dbd60437f8ef91d8de1f08ad75882547fd4931bfcc3566a0735f28db1484d31"
+    },
+    {
+      "component": "OpenJPEG",
+      "file": "OpenJPEG-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/chromium/pdfium/chromium/7243/third_party/libopenjpeg/LICENSE",
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "component": "Emscripten 4.0.10",
+      "file": "Emscripten-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.10/LICENSE",
+      "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86"
+    },
+    {
+      "component": "musl",
+      "file": "musl-COPYRIGHT.txt",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.10/system/lib/libc/musl/COPYRIGHT",
+      "sha256": "f9bc4423732350eb0b3f7ed7e91d530298476f8fec0c6c427a1c04ade22655af"
+    },
+    {
+      "component": "libc++",
+      "file": "libcxx-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.10/system/lib/libcxx/LICENSE.TXT",
+      "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b"
+    },
+    {
+      "component": "libc++abi",
+      "file": "libcxxabi-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.10/system/lib/libcxxabi/LICENSE.TXT",
+      "sha256": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c"
+    },
+    {
+      "component": "compiler-rt",
+      "file": "compiler-rt-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.10/system/lib/compiler-rt/LICENSE.TXT",
+      "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d"
+    },
+    {
+      "component": "Abseil",
+      "file": "Abseil-LICENSE.txt",
+      "url": "https://chromium.googlesource.com/chromium/src/third_party/abseil-cpp.git/+/0c63301c7ef3012c448edf67dba246465c9b2443/LICENSE?format=TEXT",
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
+    },
+    {
+      "component": "FreeType",
+      "file": "FreeType-FTL.txt",
+      "url": "https://chromium.googlesource.com/chromium/src/third_party/freetype2.git/+/320b72a2955a312f2a392bede8d6af900aec924d/docs/FTL.TXT?format=TEXT",
+      "sha256": "5a5ee54c5001bbad1cdc1a57cc3dd4c42199b2da09d39c7ee41fab002d02967f"
+    },
+    {
+      "component": "fast_float",
+      "file": "fast_float-LICENSE-MIT.txt",
+      "url": "https://chromium.googlesource.com/external/github.com/fastfloat/fast_float.git/+/cb1d42aaa1e14b09e1452cfdef373d051b8c02a4/LICENSE-MIT?format=TEXT",
+      "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+    },
+    {
+      "component": "ICU",
+      "file": "ICU-LICENSE.txt",
+      "url": "https://chromium.googlesource.com/chromium/deps/icu.git/+/a67fc91f78253e8bc055275d785b634faf27c608/LICENSE?format=TEXT",
+      "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee"
+    },
+    {
+      "component": "libjpeg-turbo",
+      "file": "libjpeg-turbo-LICENSE.txt",
+      "url": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo.git/+/e14cbfaa85529d47f9f55b0f104a579c1061f9ad/LICENSE.md?format=TEXT",
+      "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+    },
+    {
+      "component": "libjpeg-turbo IJG",
+      "file": "libjpeg-turbo-README.ijg.txt",
+      "url": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo.git/+/e14cbfaa85529d47f9f55b0f104a579c1061f9ad/README.ijg?format=TEXT",
+      "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6"
+    },
+    {
+      "component": "zlib",
+      "file": "zlib-LICENSE.txt",
+      "url": "https://chromium.googlesource.com/chromium/src/third_party/zlib.git/+/a1f2fe223f55b6ec6dd3c20796727604ed5ec74a/LICENSE?format=TEXT",
+      "sha256": "e1cfcc55c325b3f78cf55df9664abaa066e2271dffe8213347d9fccdfbac8f2c"
+    },
+    {
+      "component": "IJG JPEG 9f (Emscripten port)",
+      "file": "IJG-JPEG-9f-README.txt",
+      "url": "https://storage.googleapis.com/webassembly/emscripten-ports/jpegsrc.v9f.tar.gz",
+      "sha256": "7c25493a9f64fed34d01445467341bda77bc1cdbeccbe33558659ef173fb9ff2"
+    },
+    {
+      "component": "zlib 1.3.1 (Emscripten port)",
+      "file": "zlib-1.3.1-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE",
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    }
+  ]
+}

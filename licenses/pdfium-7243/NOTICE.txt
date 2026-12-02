@@ -1,0 +1,26 @@
+Solomon AI PDF processing: PDFium build 7243
+
+This directory accompanies @solomon_ai/pdfium's PDFium WASM engine.
+Engine provenance: wrapper 2.1.10, pdfium-lib release 7243.
+The wrapper's MIT license remains at the package root, LICENSE.md.
+Engine SHA-256: 71aec412a303a0405baee21c3d6d3f30ad2033dc02444130fe476be3976e2d09
+
+This software is based in part on the work of the Independent JPEG Group.
+This software uses the FreeType Project (https://freetype.org).
+See FreeType-FTL.txt for its copyright, permission and disclaimer notices.
+
+PDFium-LICENSE.txt preserves the engine's BSD notice and Apache 2.0 text.
+The other files preserve upstream dependency license/copyright notices.
+sources.json records their exact source URLs and SHA-256 digests.
+
+Coverage follows pdfium-lib release 7243's modules/common.py, modules/wasm.py,
+modules/config.py and PDFium chromium/7243's DEPS and GN dependency graph:
+AGG, FreeType, Little CMS, OpenJPEG, Abseil, fast_float, ICU, libjpeg-turbo,
+and zlib. Emscripten 4.0.10 supplies runtime, musl, libc++, libc++abi,
+compiler-rt, and its explicitly enabled JPEG 9f and zlib 1.3.1 ports.
+V8, XFA-only dependencies, Skia, Fontations and PartitionAlloc are disabled
+by this build's arguments/defaults; build/test-only tools are not bundled here.
+
+The build copies this bundle into dist/third-party-notices, which is included
+by the package's npm files allowlist. Reconcile this manifest whenever the
+engine, build flags or toolchain change. Earlier published tarballs are unchanged.

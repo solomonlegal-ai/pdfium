@@ -90,6 +90,7 @@ export default [
         targets: [
           { src: "src/vendor/pdfium.wasm", dest: DIST_FOLDER },
           { src: "src/vendor/*.d.ts", dest: `${DIST_FOLDER}/vendor` },
+          { src: "licenses/pdfium-7243/*", dest: `${DIST_FOLDER}/third-party-notices` },
         ],
       }),
       injectDebugLog({ message: "PDFium CJS loaded" }),

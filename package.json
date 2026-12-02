@@ -40,7 +40,10 @@
   },
   "scripts": {
     "build:watch": "rollup --config rollup.config.mjs --watch",
-    "build:prod": "rollup --config rollup.config.mjs --environment NODE_ENV:production",
+    "build:prod": "rollup --config rollup.config.mjs --environment NODE_ENV:production && npm run check:notices",
+    "check:notices": "node scripts/check-pdfium-notices.mjs",
+    "check:notices:test": "node --test scripts/check-pdfium-notices.cases.mjs",
+    "prepack": "npm run check:notices",
     "prepublishOnly": "npm run build:prod",
     "clean": "rm -rf dist",
     "check:fix": "biome check --write",

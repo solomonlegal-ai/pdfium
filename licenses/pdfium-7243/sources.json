@@ -91,7 +91,7 @@
     },
     {
       "component": "libjpeg-turbo IJG",
-      "file": "libjpeg-turbo-README.ijg",
+      "file": "libjpeg-turbo-README.ijg.txt",
       "url": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo.git/+/e14cbfaa85529d47f9f55b0f104a579c1061f9ad/README.ijg?format=TEXT",
       "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6"
     },
